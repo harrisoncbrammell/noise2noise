@@ -1,0 +1,10 @@
+.pixi/
+data/
+*.mrd
+checkpoints/
+runs/
+__pycache__/
+.claude/settings.local.json
+# reference material, cited in README
+/noise2noise/
+/original_paper.pdf
