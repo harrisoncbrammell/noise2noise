@@ -10,7 +10,7 @@ Needs [pixi](https://pixi.sh) and an NVIDIA driver with CUDA 12+ (Windows or Lin
 pixi run gpu-check
 ```
 
-Raw data (`.mrd`) is not in this repo. Put it in `data/`.
+Raw data (`.mrd`) is not in this repo. It lives in a shared folder outside it (on the dev machine `D:\Data\low_field_noise`), with a `README.md` there describing each dataset, its channels and the file format.
 
 ## References
 
