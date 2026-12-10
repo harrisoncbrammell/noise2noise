@@ -13,8 +13,11 @@ pytorch-gpu = "*"
 numpy = "*"
 matplotlib = "*"
 tqdm = "*"
+jupyterlab = ">=4.6.7,<5"
+ipykernel = ">=7.4.0,<8"
 
 [tasks]
 train = "python train.py"
 check = "python check.py"
+lab = "jupyter lab"
 gpu-check = "python -c \"import torch; print(torch.__version__, torch.version.cuda, torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')\""
